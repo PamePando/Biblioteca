@@ -1,0 +1,2 @@
+C:\Users\pamep\source\repos\BibliotecaUniversidad\SistemaMatriculaApp\obj\Debug\SistemaMatriculaApp.csproj.AssemblyReference.cache
+C:\Users\pamep\source\repos\BibliotecaUniversidad\SistemaMatriculaApp\obj\Debug\SistemaMatriculaApp.csproj.CoreCompileInputs.cache

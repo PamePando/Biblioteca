@@ -1,0 +1,6 @@
+C:\Users\pamep\source\repos\BibliotecaUniversidad\BibliotecaUniversidad\bin\Debug\BibliotecaUniversidad.dll
+C:\Users\pamep\source\repos\BibliotecaUniversidad\BibliotecaUniversidad\bin\Debug\BibliotecaUniversidad.pdb
+C:\Users\pamep\source\repos\BibliotecaUniversidad\BibliotecaUniversidad\obj\Debug\BibliotecaUniversidad.csproj.AssemblyReference.cache
+C:\Users\pamep\source\repos\BibliotecaUniversidad\BibliotecaUniversidad\obj\Debug\BibliotecaUniversidad.csproj.CoreCompileInputs.cache
+C:\Users\pamep\source\repos\BibliotecaUniversidad\BibliotecaUniversidad\obj\Debug\BibliotecaUniversidad.dll
+C:\Users\pamep\source\repos\BibliotecaUniversidad\BibliotecaUniversidad\obj\Debug\BibliotecaUniversidad.pdb
